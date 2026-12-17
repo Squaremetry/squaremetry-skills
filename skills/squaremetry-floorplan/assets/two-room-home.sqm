@@ -1,0 +1,128 @@
+{
+  "format": "squaremetry-plan",
+  "version": 1,
+  "savedAt": "2026-12-16T12:00:00.000Z",
+  "project": {
+    "schemaVersion": 1,
+    "id": "example-two-room-home",
+    "name": "Two-room starter home",
+    "units": "metric",
+    "normProfile": "nl-meetinstructie-2019-07",
+    "floors": [
+      {
+        "id": "f1",
+        "name": "Ground floor",
+        "level": 0,
+        "elevation": 0,
+        "defaultHeight": 26000,
+        "walls": [
+          {
+            "id": "s1",
+            "a": { "x": -1500, "y": -1500 },
+            "b": { "x": 40500, "y": -1500 },
+            "thickness": 3000,
+            "kind": "exterior",
+            "prov": { "src": "laser", "tol": 20 }
+          },
+          {
+            "id": "s2",
+            "a": { "x": 40500, "y": -1500 },
+            "b": { "x": 72500, "y": -1500 },
+            "thickness": 3000,
+            "kind": "exterior",
+            "prov": { "src": "laser", "tol": 20 }
+          },
+          {
+            "id": "s3",
+            "a": { "x": 72500, "y": -1500 },
+            "b": { "x": 72500, "y": 51500 },
+            "thickness": 3000,
+            "kind": "exterior",
+            "prov": { "src": "laser", "tol": 20 }
+          },
+          {
+            "id": "s4",
+            "a": { "x": 72500, "y": 51500 },
+            "b": { "x": 40500, "y": 51500 },
+            "thickness": 3000,
+            "kind": "exterior",
+            "prov": { "src": "laser", "tol": 20 }
+          },
+          {
+            "id": "s5",
+            "a": { "x": 40500, "y": 51500 },
+            "b": { "x": -1500, "y": 51500 },
+            "thickness": 3000,
+            "kind": "exterior",
+            "prov": { "src": "laser", "tol": 20 }
+          },
+          {
+            "id": "s6",
+            "a": { "x": -1500, "y": 51500 },
+            "b": { "x": -1500, "y": -1500 },
+            "thickness": 3000,
+            "kind": "exterior",
+            "prov": { "src": "laser", "tol": 20 }
+          },
+          {
+            "id": "s7",
+            "a": { "x": 40500, "y": -1500 },
+            "b": { "x": 40500, "y": 51500 },
+            "thickness": 1000,
+            "kind": "nonbearing",
+            "prov": { "src": "measured" }
+          }
+        ],
+        "rooms": {
+          "f:s1+s5+s6+s7": {
+            "name": "Living room",
+            "fn": "living",
+            "highest": 26000
+          },
+          "f:s2+s3+s4+s7": {
+            "name": "Bedroom",
+            "fn": "bedroom",
+            "highest": 26000
+          }
+        },
+        "holes": [],
+        "openings": [
+          {
+            "id": "o1",
+            "wallId": "s1",
+            "kind": "door",
+            "at": 21000,
+            "width": 9000,
+            "swing": "left-in"
+          },
+          {
+            "id": "o2",
+            "wallId": "s7",
+            "kind": "door",
+            "at": 26500,
+            "width": 8500,
+            "swing": "right-in"
+          },
+          {
+            "id": "o3",
+            "wallId": "s2",
+            "kind": "window",
+            "at": 16000,
+            "width": 12000
+          }
+        ]
+      }
+    ]
+  },
+  "derived": {
+    "ruleSet": { "id": "nl-meetinstructie-2019-07", "version": "0.1.5" },
+    "computedAt": "2026-12-16T12:00:00.000Z",
+    "main": { "key": "GOW", "area": 3550000000 },
+    "totals": {
+      "GOW": 3550000000,
+      "GOOI": 0,
+      "GOGB": 0,
+      "OEBR": 0
+    }
+  }
+}

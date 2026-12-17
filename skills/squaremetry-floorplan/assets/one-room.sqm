@@ -1,0 +1,84 @@
+{
+  "format": "squaremetry-plan",
+  "version": 1,
+  "savedAt": "2026-10-01T09:00:00.000Z",
+  "project": {
+    "schemaVersion": 1,
+    "id": "example-one-room",
+    "name": "One room",
+    "units": "metric",
+    "normProfile": "nl-meetinstructie-2019-07",
+    "floors": [
+      {
+        "id": "f1",
+        "name": "Ground floor",
+        "level": 0,
+        "elevation": 0,
+        "defaultHeight": 26000,
+        "walls": [
+          {
+            "id": "s1",
+            "a": { "x": -1500, "y": -1500 },
+            "b": { "x": 41500, "y": -1500 },
+            "thickness": 3000,
+            "kind": "exterior",
+            "prov": { "src": "laser", "tol": 20 }
+          },
+          {
+            "id": "s2",
+            "a": { "x": 41500, "y": -1500 },
+            "b": { "x": 41500, "y": 51500 },
+            "thickness": 3000,
+            "kind": "exterior",
+            "prov": { "src": "laser", "tol": 20 }
+          },
+          {
+            "id": "s3",
+            "a": { "x": 41500, "y": 51500 },
+            "b": { "x": -1500, "y": 51500 },
+            "thickness": 3000,
+            "kind": "exterior",
+            "prov": { "src": "measured" }
+          },
+          {
+            "id": "s4",
+            "a": { "x": -1500, "y": 51500 },
+            "b": { "x": -1500, "y": -1500 },
+            "thickness": 3000,
+            "kind": "exterior",
+            "prov": { "src": "measured" }
+          }
+        ],
+        "rooms": {
+          "f:s1+s2+s3+s4": {
+            "name": "Living room",
+            "fn": "living",
+            "highest": 26000
+          }
+        },
+        "holes": [],
+        "openings": [
+          {
+            "id": "o1",
+            "wallId": "s1",
+            "kind": "door",
+            "at": 21500,
+            "width": 9000,
+            "swing": "left-in"
+          }
+        ]
+      }
+    ]
+  },
+  "derived": {
+    "ruleSet": { "id": "nl-meetinstructie-2019-07", "version": "0.1.5" },
+    "computedAt": "2026-10-01T09:00:00.000Z",
+    "main": { "key": "GOW", "area": 2000000000 },
+    "totals": {
+      "GOW": 2000000000,
+      "GOOI": 0,
+      "GOGB": 0,
+      "OEBR": 0
+    }
+  }
+}

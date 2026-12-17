@@ -1,0 +1,14 @@
+{
+  "name": "squaremetry-skills",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Official AI Agent Skills (SKILL.md) for Squaremetry floor plans (.sqm), MCP servers, measuring standards, and Public API v1.",
+  "license": "MIT",
+  "scripts": {
+    "test": "node tests/validate.mjs"
+  },
+  "engines": {
+    "node": ">=22.18.0"
+  }
+}
